@@ -47,38 +47,27 @@ My objective is to develop strong engineering skills in infrastructure automatio
 
 ```text
 devops-engineering-journey/
-│
 ├── linux/
-├── git-github/
-├── networking/
+│   ├── Practice/
+│   │   ├── README.md
+│   │   ├── example.txt
+│   │   ├── practice_example.zip
+│   │   └── unzip_files/
+│   ├── Notes/
+│   │   └── README.md
+│   ├── Project/ (planned)
+│   └── README.md
 ├── python/
+│   ├── Notes/
+│   │   └── README.md
+│   ├── Practice/ (planned)
+│   ├── Project/ (planned)
+│   └── README.md
 ├── aws/
-├── docker/
-├── jenkins/
-├── github-actions/
-├── terraform/
-├── ansible/
-├── kubernetes/
-│
-├── ai-engineering/
-│   ├── generative-ai/
-│   ├── llm/
-│   ├── rag/
-│   └── ai-apis/
-│
-├── ai-deployment/
-│   ├── fastapi/
-│   ├── model-serving/
-│   ├── docker-deployment/
-│   └── cloud-deployment/
-│
-├── mlops/
-├── llmops/
-│
-├── projects/
-│
 └── README.md
 ```
+
+Other roadmap areas listed below will be added as the portfolio grows.
 
 ## 🧪 Hands-on Projects
 
