@@ -1,0 +1,2 @@
+I am learning Python file handling.
+This text was written by my Python program.
