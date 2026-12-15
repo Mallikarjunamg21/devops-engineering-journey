@@ -26,12 +26,12 @@ My objective is to develop strong engineering skills in infrastructure automatio
 
 | Area | Technologies / Concepts | Status |
 |---|---|---|
-| Linux | Commands, permissions, Bash, system administration | In Progress |
-| Git & GitHub | Version control, branching, pull requests | Planned |
+| Linux | Commands, permissions, Bash, system administration | Finished |
+| Git & GitHub | Version control, branching, pull requests | Finished |
 | Networking | DNS, SSH, HTTP/HTTPS, ports | Planned |
-| Python | Automation, scripting, APIs | Planned |
+| Python | Automation, scripting, APIs | Finished |
 | AWS | IAM, EC2, S3, VPC, CloudWatch | Planned |
-| Docker | Images, containers, volumes | Planned |
+| Docker | Images, containers, volumes | In progress |
 | Jenkins | CI/CD, pipeline automation | Planned |
 | GitHub Actions | Workflow automation, CI/CD | Planned |
 | Terraform | Infrastructure as Code | Planned |
