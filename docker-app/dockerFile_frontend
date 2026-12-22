@@ -1,0 +1,20 @@
+# Start from a Node.js image.
+FROM node:18-slim
+
+# Default backend URL for the separately networked backend container.
+ENV API_URL=http://docker-app-backend:8000/api
+
+# Copy the frontend application into the image.
+ADD frontend /app
+
+# Run npm commands from the frontend directory.
+WORKDIR /app
+
+# Install frontend dependencies.
+RUN npm install
+
+# Start the frontend server.
+ENTRYPOINT ["npm"]
+
+CMD ["start"]
+
